@@ -6,14 +6,14 @@ I'm **Divyansh (Dev)**, a computer science student studying AI and machine learn
 
 ## Selected projects
 
-**CropWise** · Multilingual voice assistant  
-A farmer can ask about the weather, check crop prices or get a soil report explained aloud.
+**CropWise** · Multilingual AI Farming Assistant  
+Helps farmers access weather forecasts, crop prices and soil insights through multilingual voice interactions.
 
-**Driftline** · Voice and document search  
-If a spec says “12 weeks” and someone says “8 weeks” in a meeting, Driftline flags the mismatch for review.
+**MediKiosk** · AI-Powered Patient Case Tracking System  
+Combines multilingual voice interviews, intelligent follow-up questions, 3D body mapping, QR-based patient identification and automated clinical summaries for doctor review.
 
-**VIVEKA** · Retrieval-augmented generation  
-A reading companion for nine volumes of Swami Vivekananda’s writing. It separates direct quotes from the model’s interpretation.
+**VIVEKA** · AI-Powered Digital Mentor  
+A RAG-based intelligent companion built on nine volumes of Swami Vivekananda’s complete works, delivering context-aware responses with source attribution.
 
 <img src="./signal.gif" width="100%" alt="">
 
