@@ -26,3 +26,7 @@ A RAG-based intelligent companion built on nine volumes of Swami Vivekananda’s
 | APIs and data | FastAPI, Java, Spring Boot, MySQL, MongoDB |
 
 **Interested in collaborating on multilingual voice tools?** [Email me](mailto:pateldivyansh562@gmail.com).
+
+<br>
+
+<img src="./activity.gif" width="100%" alt="Contribution Animation">
